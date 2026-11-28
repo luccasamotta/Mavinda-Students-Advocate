@@ -17,7 +17,7 @@ Thanks for wanting to improve the agent. Contributions to the prompt, the docs a
 
 ## Rules for the files
 
-- `PROMPT.md` is the source of truth. If you change it, copy the part below the `---` line into `CLAUDE.md` so they stay identical. Check with:
+- `PROMPT.md` is the source of truth. If you change it, copy the part below the `---` line into `AGENTS.md` so they stay identical. Check with:
 
   ```bash
   ./scripts/check-prompt-sync.sh

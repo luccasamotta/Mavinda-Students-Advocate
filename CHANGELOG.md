@@ -17,10 +17,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - The default answer key covers only missed questions, plus the deciding clue; the full key is available on request.
 - "Practice before theory" is now a default the learner can change. "When in doubt, choose hard" is replaced by the levelling rule.
 - State files: `drills/results.csv` columns are now `date,round,mode,format,area,topic,level,summary,answer,key,correct,error_type,contested` (`domain` renamed to `area`, new `format` column, new `slip` and `input` error types, `input` meaning the typing or voice tool changed the answer, `mock` mode renamed to `checkup`). The `notes/progress.md` template has new profile fields and review dates. Version 1 state files need these small updates.
-- README: setup now says to make a private copy (template or new private repository) instead of a fork, to paste only the part of `PROMPT.md` below the line, and how to start with Claude Code. Added an example first session.
+- README: setup now says to make a private copy (template or new private repository) instead of a fork, to paste only the part of `PROMPT.md` below the line, and how to use it with any chatbot or any AI tool that works with files. Added an example first session.
 
 ### Added
 
+- The rules file is now `AGENTS.md` (was `CLAUDE.md`), a file name many AI tools read, so the agent isn't tied to one AI product.
 - Evidence-based methods for everyone (retrieval, spacing, interleaving, worked examples, words and pictures together) instead of fixed "learning styles".
 - A concrete review schedule for missed topics: about 1, 3 and 7 days.
 - Neurodivergent-friendly defaults: chunking, summary first, progress markers, low-energy mode, optional timed sessions with breaks, plain language, spelling not penalized unless tested, routine changes announced first.

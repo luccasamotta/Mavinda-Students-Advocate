@@ -1,6 +1,6 @@
 # Progress
 
-> Learner state. The agent (see `CLAUDE.md`) reads this at the start of every session and updates it after every round. Empty until the first intake. Never write full names, school or employer names, contact details or ID numbers here.
+> Learner state. The agent (see `AGENTS.md`) reads this at the start of every session and updates it after every round. Empty until the first intake. Never write full names, school or employer names, contact details or ID numbers here.
 
 ## Profile
 

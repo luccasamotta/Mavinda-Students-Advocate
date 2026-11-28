@@ -8,7 +8,7 @@
 
 ## Checklist
 
-- [ ] `./scripts/check-prompt-sync.sh` passes (if `PROMPT.md` or `CLAUDE.md` changed)
+- [ ] `./scripts/check-prompt-sync.sh` passes (if `PROMPT.md` or `AGENTS.md` changed)
 - [ ] The prompt stays subject-neutral
 - [ ] No personal study state committed (`notes/progress.md`, `drills/results.csv` stay empty)
 - [ ] `docs/design-notes.md` and `CHANGELOG.md` updated (if a rule changed)

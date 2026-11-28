@@ -12,22 +12,22 @@ For any subject, from cybersecurity to biology.
 
 ### Option 1: any chatbot (easiest)
 
-Works with Claude.ai, ChatGPT, Gemini and others.
+Works with any chatbot that accepts instructions.
 
 1. Open [`PROMPT.md`](PROMPT.md) and copy everything **below the line** (`---`).
 2. Paste it where your chatbot keeps standing instructions (project instructions, custom instructions, a custom bot), or send it as your first message.
 3. Say hi. It asks what you want to learn. Say "quick start" if you want to begin right away and answer the rest later.
 4. At the end of each session it gives you a `STATE` block. Save it (a note is fine) and paste it back next time.
 
-### Option 2: Claude Code (saves your progress in files for you)
+### Option 2: an AI tool that works with files (saves your progress for you)
 
 1. Make your own **private** copy of this repository:
    - If you see a green **Use this template** button at the top of this page: click it, choose **Create a new repository**, and set it to **Private**.
    - If you don't see it: create a new private repository on GitHub and copy these files into it (**Code** → **Download ZIP**, unzip, upload).
    - Don't fork. A fork of a public repository is always public, and so would your scores be.
-2. Install [Claude Code](https://claude.com/claude-code).
-3. Download your private copy to your computer (for example with `git clone` or GitHub Desktop), open a terminal in that folder and type `claude`.
-4. Say hi. It reads `CLAUDE.md` on its own, asks a few questions about you and your goal, and saves your progress after every round.
+2. Download your private copy to your computer (for example with `git clone` or GitHub Desktop).
+3. Open that folder in any AI tool that can read and edit files on your computer.
+4. Say hi. Many tools read `AGENTS.md` on their own. If yours doesn't, tell it: "read AGENTS.md and follow it". It asks a few questions about you and your goal, and saves your progress after every round.
 
 ## What it does
 
@@ -70,7 +70,7 @@ Mavinda: OK. I'll use general knowledge and tell you when I do.
 
 | File | What it's for |
 |---|---|
-| `CLAUDE.md` | The agent's rules. Claude Code reads it on its own. |
+| `AGENTS.md` | The agent's rules. Many AI tools read it on their own. |
 | `PROMPT.md` | The same rules, to paste into any other chatbot. |
 | `notes/progress.md` | Your profile, scores, mistakes, review dates and where you stopped. |
 | `drills/results.csv` | Every question you answered. |
