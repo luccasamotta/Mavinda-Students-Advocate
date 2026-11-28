@@ -1,0 +1,12 @@
+{
+  // Long lines are fine in prose and tables.
+  "MD013": false,
+  // Inline HTML is used for the centered header in README.md.
+  "MD033": false,
+  // README.md starts with the card image, not a heading.
+  "MD041": false,
+  // Bold labels inside the prompt are intentional, not headings.
+  "MD036": false,
+  // The Code of Conduct is vendored verbatim from the Contributor Covenant.
+  "MD024": { "siblings_only": true }
+}
