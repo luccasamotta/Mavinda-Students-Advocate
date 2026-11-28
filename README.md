@@ -4,9 +4,9 @@
 
 # "Mavinda, Students' Advocate" - Study Agent
 
-_People should not be taught what to think, but how to think._ (An idea often attributed to Margaret Mead.)
+_People should not be taught what to think, but how to think._
 
-A study coach that runs inside an AI chatbot. It works for any subject: biology, a new language, math, coding, cybersecurity, a school subject, a skill for work, a project, or something you're just curious about. A test is one possible goal, not the only one.
+For any subject, from cybersecurity to biology.
 
 ## How to use it
 
@@ -70,7 +70,7 @@ Mavinda: OK. I'll use general knowledge and tell you when I do.
 
 | File | What it's for |
 |---|---|
-| `CLAUDE.md` | The coach's rules. Claude Code reads it on its own. |
+| `CLAUDE.md` | The agent's rules. Claude Code reads it on its own. |
 | `PROMPT.md` | The same rules, to paste into any other chatbot. |
 | `notes/progress.md` | Your profile, scores, mistakes, review dates and where you stopped. |
 | `drills/results.csv` | Every question you answered. |

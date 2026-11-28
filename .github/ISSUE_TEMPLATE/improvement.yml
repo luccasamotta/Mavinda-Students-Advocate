@@ -19,6 +19,6 @@ body:
     id: rule
     attributes:
       label: Proposed rule
-      description: What should the coach do instead? Keep it subject-neutral.
+      description: What should the agent do instead? Keep it subject-neutral.
     validations:
       required: true

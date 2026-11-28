@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for wanting to improve the coach. Contributions to the prompt, the docs and the templates are welcome.
+Thanks for wanting to improve the agent. Contributions to the prompt, the docs and the templates are welcome.
 
 ## Before you start
 
