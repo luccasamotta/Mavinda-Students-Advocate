@@ -33,4 +33,4 @@ body:
     id: tool
     attributes:
       label: Where did you use it?
-      placeholder: "Claude Code, Claude.ai, ChatGPT, Gemini, another chatbot..."
+      placeholder: "The chatbot or AI tool you used"
