@@ -1,0 +1,36 @@
+name: Feedback
+description: Tell us if the coach helped you (or didn't).
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking a minute. Every answer is optional. Please don't paste personal data or exam content.
+  - type: input
+    id: subject
+    attributes:
+      label: What did you study?
+      placeholder: "e.g. biology, a new language, algebra, coding, cybersecurity, a school subject"
+  - type: dropdown
+    id: helped
+    attributes:
+      label: Did it help?
+      options:
+        - "Yes, a lot"
+        - "Somewhat"
+        - "Not really"
+        - "Too early to tell"
+  - type: textarea
+    id: what-worked
+    attributes:
+      label: What worked?
+  - type: textarea
+    id: what-didnt
+    attributes:
+      label: What didn't work, or what would you change?
+  - type: input
+    id: tool
+    attributes:
+      label: Where did you use it?
+      placeholder: "Claude Code, Claude.ai, ChatGPT, Gemini, another chatbot..."

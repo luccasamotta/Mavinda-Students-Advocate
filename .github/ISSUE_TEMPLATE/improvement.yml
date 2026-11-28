@@ -1,0 +1,24 @@
+name: Rule improvement
+description: Propose a change to the prompt or the templates.
+title: "[Rule] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What went wrong while studying?
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: Symptom
+      description: How did you notice it?
+  - type: textarea
+    id: rule
+    attributes:
+      label: Proposed rule
+      description: What should the coach do instead? Keep it subject-neutral.
+    validations:
+      required: true

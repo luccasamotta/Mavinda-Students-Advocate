@@ -1,0 +1,29 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prompt sync
+        run: ./scripts/check-prompt-sync.sh
+
+      - name: State templates are empty
+        run: |
+          test "$(wc -l < drills/results.csv)" -eq 1 || { echo "drills/results.csv must contain only the header" >&2; exit 1; }
+
+      - name: Markdown lint
+        uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: |
+            **/*.md
+            !LICENSE
