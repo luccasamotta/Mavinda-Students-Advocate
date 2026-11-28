@@ -10,7 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- The coach now works for any subject and any goal (a test, a skill, a project or curiosity), not only multiple-choice certification exams. It introduces itself as Mavinda.
+- The agent now works for any subject and any goal (a test, a skill, a project or curiosity), not only multiple-choice certification exams. It introduces itself as Mavinda.
 - Intake offers a "quick start" with defaults and a path without an exam; preferences are re-checked about every 5 sessions.
 - Practice formats fit the subject: short answer, free recall, worked problems, code, speaking and writing, diagram labelling, case studies and multiple choice. Open answers are graded against a stated rubric. "Choose two" questions only when the real assessment uses them.
 - "Mock exams" became optional "check-ups", with weights from the official syllabus if one exists, otherwise agreed with the learner.
@@ -29,7 +29,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Privacy and safety rules: permission before saving sensitive notes, no names or contact details in state files, care for minors, and what to do in serious distress.
 - Accuracy rules: no invented sources, step-by-step checks for math and code, a clear list of facts that change over time, concepts only for health, legal and financial topics.
 - Language rules for conversations and material in different languages.
-- Today's date: the coach asks for it when it can't see it, so review dates work.
+- Today's date: the agent asks for it when it can't see it, so review dates work.
 - The `STATE` block lists the topics asked so far, in a compact format, so questions aren't repeated without file access.
 
 ### Fixed
@@ -43,7 +43,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
-- Adaptive study coach prompt (`PROMPT.md`) and the same prompt as `CLAUDE.md` for Claude Code.
+- Adaptive study agent prompt (`PROMPT.md`) and the same prompt as `CLAUDE.md` for Claude Code.
 - Empty state templates: `notes/progress.md` and `drills/results.csv`.
 - Design notes explaining why each rule exists.
 - CC BY-NC-SA 4.0 license, Code of Conduct, contributing guide, issue and pull request templates.

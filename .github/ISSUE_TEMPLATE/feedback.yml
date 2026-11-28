@@ -1,5 +1,5 @@
 name: Feedback
-description: Tell us if the coach helped you (or didn't).
+description: Tell us if the agent helped you (or didn't).
 title: "[Feedback] "
 labels: ["feedback"]
 body:

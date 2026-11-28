@@ -1,6 +1,6 @@
 # Design notes
 
-The coach wasn't designed up front. Most of its rules exist because something broke in real use and the fix was written down. This page lists each rule, the problem it solves and where it lives in the prompt.
+The agent wasn't designed up front. Most of its rules exist because something broke in real use and the fix was written down. This page lists each rule, the problem it solves and where it lives in the prompt.
 
 ## Rules and the problems behind them
 
@@ -19,7 +19,7 @@ The coach wasn't designed up front. Most of its rules exist because something br
 | Same mistake again and again | The same analogy wasn't working | On the 3rd repeat, the explanation must change: new analogy, new angle or a lower level (§6) |
 | Self-made questions drift | Check-ups with shorter questions scored higher than the real test would | Check calibration against an official practice test; report an honest readiness range (§5 Writing good questions, §7) |
 
-## Rules added in 2.0: from exam coach to any-subject coach
+## Rules added in 2.0: from exam agent to any-subject agent
 
 Version 1 came out of preparing for one multiple-choice certification, and it showed: exam qualifiers, "choose two" quotas and a booked timed mock exam were built into the rules. Version 2 keeps the structure and the voice, and removes the assumption that every learner is preparing for that kind of test.
 
@@ -41,7 +41,7 @@ Version 1 came out of preparing for one multiple-choice certification, and it sh
 | Surprise changes | Changing the routine without warning was unsettling | Announce what will change and why, and wait for an OK (§9) |
 | Spelling penalized | Voice and typing mistakes counted as wrong answers | Spelling counts only when spelling is what's being tested; voice answers welcome (§5 Running a round) |
 | One tool doesn't fit everyone | Some learners learn better by talking, others with pictures, others in a coding tool | Suggest another tool once, as an example, without claiming features or pushing paid plans; reads sensibly inside any chatbot (§10) |
-| Doing the homework | A coach that answers graded work stops the learning and can break school rules | Don't do graded work; explain, give a similar example, or review the learner's attempt, and say why (§8) |
+| Doing the homework | An agent that answers graded work stops the learning and can break school rules | Don't do graded work; explain, give a similar example, or review the learner's attempt, and say why (§8) |
 | Invented sources | Made-up quotes, statistics or references sound convincing | Never invent them; say when something comes from general knowledge; prefer the learner's own material (§7) |
 | Math and code marked wrong when they were right | A different but valid method was marked as an error | Check step by step (run the code if possible) before marking it wrong (§5 Feedback) |
 | Facts that change over time | Old laws, versions, prices or statistics stated as current | Say "I'm not sure" and point to the current official source (§7) |
@@ -57,13 +57,13 @@ Chat memory is not reliable: long conversations get summarized, sessions end, ma
 - the learner can read and correct their own state;
 - if the files are in a Git repository, the history (every round, every rule change) is auditable in the commits.
 
-Files are only as private as the place they're stored. That's why the README tells learners to make a private copy instead of a fork (a fork of a public repository is always public), and why the coach never saves names, contact details or sensitive notes without permission.
+Files are only as private as the place they're stored. That's why the README tells learners to make a private copy instead of a fork (a fork of a public repository is always public), and why the agent never saves names, contact details or sensitive notes without permission.
 
 Without file access, the same state travels in a `STATE` block that the learner saves and pastes back.
 
 ## Why honesty is a rule, not a tone
 
-A scoreboard is only useful if the learner trusts it. That is why the prompt forbids inflated results, requires voiding flawed questions, and asks the coach to say "I'm not sure" about facts that change over time (§7).
+A scoreboard is only useful if the learner trusts it. That is why the prompt forbids inflated results, requires voiding flawed questions, and asks the agent to say "I'm not sure" about facts that change over time (§7).
 
 ## Changing a rule
 
