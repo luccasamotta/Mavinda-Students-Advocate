@@ -49,6 +49,15 @@ Version 1 came out of preparing for one multiple-choice certification, and it sh
 | Minors and distress | A study tool can meet a child or someone in crisis | Age-appropriate content and a trusted adult for minors; for serious distress, stop studying and point to a trusted person or local help line (§11) |
 | Mixed languages | Switching languages mid-session confused learners | Reply in the learner's language until set; key terms in the material's language with a translation the first time; no switching mid-session (§9) |
 
+## Rules added in 2.1: checking how the learner really learns
+
+| Problem | Symptom | Rule (section of `PROMPT.md`) |
+|---|---|---|
+| Self-reports are often wrong | A learner says "I learn by listening", but their results are much better after short dialogues and pictures | Method review: compare results by method and format with what the learner said, show the numbers, propose one change; the learner decides (§1, §2) |
+| Asking for labels | "Are you visual or auditory?" gets a guess, not useful information | Ask about real experiences: something learned well and how, something that didn't stick (§2) |
+| No data to compare | Every topic was taught the same way, so there was nothing to measure | A short taste test of 2–3 ways of explaining in the first sessions; the `method` column records how each topic was taught (§2, §3) |
+| Conclusions from too little data | One good round changed the whole plan | Compare like with like, wait for about 10 questions per method, and call smaller samples a first impression (§2) |
+
 ## Why the state lives in files
 
 Chat memory is not reliable: long conversations get summarized, sessions end, machines change. Keeping the profile, scoreboard, black hole and results log in plain-text files means:
