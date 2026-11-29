@@ -1,12 +1,12 @@
+# "Mavinda, Students' Advocate" - Study Agent
+
 <p align="center">
   <img src="assets/mavinda-students-advocate.png" alt="Mavinda, Students' Advocate, a Magic: The Gathering card from Strixhaven: School of Mages, art by Wesley Burt" width="280">
 </p>
 
-# "Mavinda, Students' Advocate" - Study Agent
-
 _People should not be taught what to think, but how to think._
 
-For any subject, from cybersecurity to biology.
+Use this as an assistant to help you learn anything you want.
 
 ## How to use it
 
