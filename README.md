@@ -32,6 +32,8 @@ Works with any chatbot that accepts instructions.
 ## What it does
 
 - Starts with a few questions about your goal and how you like to learn. Or say "quick start" and answer them later.
+- Spends the first sessions finding out how you really learn: it asks about things you learned well, and tries a few ways of explaining to see what works.
+- Every few sessions, it checks your results against what you said about yourself. If you said you learn by listening but short dialogues with pictures work better for you, it shows you the numbers and suggests a change. You decide.
 - Picks practice that fits the subject: short answers, problems to solve, code to write, speaking and writing for languages, diagrams to label, real-life cases. Multiple choice only when it makes sense.
 - Uses methods that work for everyone: recalling instead of rereading, coming back over several days, mixing topics, solved examples, words together with pictures.
 - Brings your mistakes back after about 1, 3 and 7 days, with new wording, until they stick.

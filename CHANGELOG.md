@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-11-29
+
+### Added
+
+- Finding out how you learn: the first sessions ask about real past experiences ("something you learned well, and how") instead of labels, and run a short taste test of 2–3 ways of explaining (dialogue, diagram, worked example, analogy, hands-on).
+- Method review after the first 3 sessions and then about every 5: results by teaching method and by question format are compared with what the learner said about themselves, shown with numbers in 3 lines or fewer, and turned into one proposed change. The learner decides.
+- `method` column at the end of `drills/results.csv` (how the topic was last taught). Older rows without it still work.
+- Learning profile in `notes/progress.md` and the `STATE` block: how the learner says they learn, what the data shows, what changed, and the date of the last review; scoreboard by method and format.
+
+### Changed
+
+- The quick start now also asks the first "how you learn" question.
+- The "is this still working?" check is now part of the method review, so feelings and results are looked at together.
+
 ## [2.0.0] - 2026-11-28
 
 ### Changed

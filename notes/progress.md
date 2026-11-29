@@ -13,7 +13,9 @@
 - **Language (conversation / material):**
 - **Tone and length:** short and plain (default)
 - **Correction style:** direct (default)
-- **What helps understanding:** _(analogies, examples, pictures, steps, hands-on, talking it through)_
+- **How I say I learn (my words):** _(e.g. "I learned guitar by copying videos", plus analogies, examples, pictures, steps, hands-on, talking it through)_
+- **What the data shows:** _(filled in by the method review: what worked best, with numbers)_
+- **What changed after the last review:**
 - **Order:** practice first (default)
 - **Acronyms spelled out:** yes
 - **Format and access needs:** same layout every time (default)
@@ -23,7 +25,7 @@
 - **Check-up areas and weights:** _(from the official blueprint, or agreed together)_
 - **Error budget (topics not worth the effort):**
 - **Notes saved with permission:** _(short, written as a method, e.g. "one question at a time works best")_
-- **Last preference check:**
+- **Last method review:**
 
 ## Scoreboard
 
@@ -34,6 +36,11 @@
 **By area:**
 
 | Area | Correct / total | % |
+|---|---|---|
+
+**By method and format** (for the method review):
+
+| Method or format | Correct / total | % |
 |---|---|---|
 
 **Round log:**
