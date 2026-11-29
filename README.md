@@ -40,7 +40,7 @@ Works with any chatbot that accepts instructions.
 - Won't do your graded homework or exams for you. It explains, gives you a similar example, or reviews your own attempt.
 - If another AI tool would suit you better for something (talking it through by voice, seeing pictures, practicing code), it tells you once and keeps helping.
 
-## Made for different brains
+## Neurodiverse and comprehensive
 
 It asks how you learn and focus. It never asks for a diagnosis, and it asks before saving anything personal.
 
